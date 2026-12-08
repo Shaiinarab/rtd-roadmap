@@ -38,6 +38,10 @@ jobs:
           test -s docs/research-and-transfer.md
           test -s docs/assessment.md
           test -s templates/project-brief.md
+          test -s templates/evidence-log.md
+          test -s templates/experiment-log.md
+          test -s templates/validation-report.md
+          test -s docs/deployment.md
           python -m json.tool manifest.json > /dev/null
       - name: Prepare static Pages artifact
         run: |
