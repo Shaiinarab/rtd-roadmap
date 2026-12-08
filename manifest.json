@@ -1,0 +1,41 @@
+{
+  "version": "0.1.0",
+  "updated": "2026-12-08",
+  "status": "draft-not-institutionally-approved",
+  "title": "RTD Roadmap — Research & Technological Development",
+  "language": "fa-IR",
+  "site": "https://shaiinarab.github.io/rtd-roadmap/",
+  "purpose": "Cross-disciplinary, evidence-led pathway connecting research, engineering development, verification, validation, and responsible technology transfer.",
+  "delivery": {
+    "hosting": "github-pages",
+    "workflow": ".github/workflows/pages.yml",
+    "runtime_dependencies": [],
+    "tools_policy": "free-and-open-first; no paid API, GPU, lab, or hardware prerequisite",
+    "progress_storage": "browser-local-only"
+  },
+  "stages": [
+    "problem-framing",
+    "evidence-discovery",
+    "research-design",
+    "system-feasibility",
+    "proof-of-concept",
+    "prototype-development",
+    "verification-validation",
+    "technology-transfer",
+    "impact-review"
+  ],
+  "technical_lanes": [
+    "software-ai-data",
+    "embedded-iot-robotics",
+    "computational-science",
+    "security-reliability",
+    "product-human-systems"
+  ],
+  "related_projects": [
+    "https://github.com/Shaiinarab/zand-ce-association",
+    "https://github.com/Shaiinarab/zand-researcher",
+    "https://github.com/Shaiinarab/workshop-zero",
+    "https://github.com/Shaiinarab/bootcraft-workshops"
+  ],
+  "approval_notice": "This is an independent educational framework. Publication does not imply institutional approval, confirmed supervision, budget, facilities, or equipment."
+}
