@@ -1,0 +1,81 @@
+name: Validate RTD Roadmap
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+      - name: Validate required files and manifest
+        run: |
+          set -eu
+          for path in \
+            index.html README.md manifest.json \
+            assets/site.css assets/app.js assets/favicon.svg \
+            docs/roadmap.md docs/governance.md docs/research-and-transfer.md docs/assessment.md \
+            docs/deployment.md \
+            templates/project-brief.md templates/evidence-log.md \
+            templates/experiment-log.md templates/validation-report.md
+          do
+            test -s "$path" || { echo "::error::Missing file: $path"; exit 1; }
+          done
+          python3 -m json.tool manifest.json > /dev/null
+      - name: Validate page structure and local assets
+        run: |
+          python3 - <<'PY'
+          from html.parser import HTMLParser
+          from pathlib import Path
+          import json
+          root = Path(".")
+          html = (root / "index.html").read_text(encoding="utf-8")
+          manifest = json.loads((root / "manifest.json").read_text(encoding="utf-8"))
+
+          class PageCheck(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.ids = set()
+                  self.duplicates = []
+                  self.links = []
+                  self.phases = 0
+                  self.progress = 0
+              def handle_starttag(self, tag, attrs):
+                  attrs = dict(attrs)
+                  element_id = attrs.get("id")
+                  if element_id:
+                      if element_id in self.ids:
+                          self.duplicates.append(element_id)
+                      self.ids.add(element_id)
+                  for attr in ("href", "src"):
+                      value = attrs.get(attr, "")
+                      if value:
+                          self.links.append(value)
+                  if "data-phase-card" in attrs:
+                      self.phases += 1
+                  if "data-progress" in attrs:
+                      self.progress += 1
+
+          parser = PageCheck()
+          parser.feed(html)
+          assert not parser.duplicates, f"Duplicate IDs: {parser.duplicates}"
+          assert parser.phases == 9, f"Expected 9 roadmap stages, found {parser.phases}"
+          assert parser.progress == 9, f"Expected 9 progress gates, found {parser.progress}"
+          assert len(manifest["stages"]) == 9, "Manifest stage count does not match the page"
+          for value in parser.links:
+              if value.startswith(("https://", "http://", "mailto:", "tel:", "//", "#", "data:")):
+                  continue
+              path = value.split("#", 1)[0].split("?", 1)[0]
+              if not path:
+                  continue
+              target = (root / path.lstrip("./")).resolve()
+              assert target.exists(), f"Broken local reference: {value}"
+          print("RTD page checks passed: 9 stages, 9 gates, unique IDs, local assets present.")
+          PY
