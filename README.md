@@ -52,6 +52,11 @@ RTD مسیر تبدیل یک مسئله یا پرسش معتبر به نتیجه
 - [NASA — Systems Engineering Handbook](https://www.nasa.gov/reference/system-engineering-handbook-appendix/): نیازمندی، راستی‌آزمایی و اعتبارسنجی.
 - [WIPO — IP Policies for Universities and Research Institutions](https://www.wipo.int/en/web/technology-transfer/ip-policies): مالکیت فکری و انتقال فناوری.
 
+
+## GitHub Pages
+
+برای نخستین انتشار در مخزن جدید، یک‌بار در [Settings → Pages](https://github.com/Shaiinarab/rtd-roadmap/settings/pages) مقدار **Source** را روی **GitHub Actions** تنظیم کنید. سپس workflow با نام **Build and deploy RTD Roadmap** اجرا می‌شود. راهنمای کامل: [docs/deployment.md](docs/deployment.md).
+
 ## وضعیت
 
 این مخزن یک چارچوب آموزشی پیشنهادی و مستقل است. انتشار آن به‌معنی تصویب رسمی مؤسسه، تأیید استاد مشاور، تخصیص بودجه یا فراهم بودن تجهیزات نیست. پیش از هر فعالیت واقعی، مجوزها، مسئولیت‌ها، سیاست مالکیت فکری و الزامات ایمنی باید جداگانه بررسی شوند.
