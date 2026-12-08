@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a1119">
+  <meta name="description" content="نقشه راه میان‌رشته‌ای پژوهش و توسعه فناوری؛ از کشف مسئله و طراحی پژوهش تا نمونه‌سازی، اعتبارسنجی و انتقال فناوری.">
+  <meta property="og:title" content="RTD Roadmap — Research & Technological Development">
+  <meta property="og:description" content="از پرسش تا فناوری قابل اعتماد؛ مسیر یادگیری ماژولار و پروژه‌محور.">
+  <title>RTD Roadmap · پژوهش و توسعه فناوری</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+  <link rel="stylesheet" href="./assets/site.css">
+  <script defer src="./assets/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">رفتن به محتوای اصلی</a>
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="RTD Roadmap — خانه">
+      <span class="brand-mark">RTD</span>
+      <span class="brand-name"><b>RESEARCH · TECHNOLOGY</b><small>DEVELOPMENT ROADMAP</small></span>
+    </a>
+    <nav class="main-nav" aria-label="ناوبری اصلی">
+      <a href="#roadmap">مراحل</a><a href="#tracks">حوزه‌ها</a><a href="#method">روش اجرا</a><a href="#resources">منابع</a>
+      <a class="nav-github" href="https://github.com/Shaiinarab/rtd-roadmap">GitHub ↗</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="hero-copy">
+        <p class="eyebrow">A CROSS-DISCIPLINARY LEARNING SYSTEM / 001</p>
+        <p class="hero-kicker">OBSERVE · QUESTION · BUILD · VERIFY</p>
+        <h1>از پرسش تا<br><em>فناوریِ قابل اعتماد.</em></h1>
+        <p class="hero-lead">مسیر پژوهش و توسعه فناوری برای تبدیل مسئله‌های واقعی به شواهد، آزمایش، نمونه‌های قابل ارزیابی و راه‌حل‌های مسئولانه. نه فهرست ابزار؛ نه تقویم اجباری.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#roadmap">شروع از نقشه راه ↓</a>
+          <a class="button secondary" href="https://github.com/Shaiinarab/rtd-roadmap/blob/main/docs/roadmap.md">نسخه کامل و جزئیات ↗</a>
+        </div>
+        <div class="hero-note"><span class="pulse"></span> ماژولار · میان‌رشته‌ای · ابزارهای آزاد · پیشرفت بر اساس خروجی</div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="core"><span>RTD</span><b>MAKE<br>IT TESTABLE</b></div>
+        <span class="node node-a">R</span><span class="node node-b">T</span><span class="node node-c">D</span>
+        <span class="node node-d">V&amp;V</span><span class="node node-e">TRL</span>
+        <p class="visual-caption">RESEARCH → DEVELOPMENT → IMPACT</p>
+      </div>
+    </section>
+
+    <section class="section intro" id="about">
+      <div><p class="eyebrow">THE PURPOSE / 01</p><h2>پژوهش را به <em>نتیجه قابل آزمون</em> وصل کن.</h2></div>
+      <p class="muted">RTD چرخه‌ای میان‌رشته‌ای است: مسئله را درست تعریف می‌کنیم، وضعیت دانش و فناوری را می‌سنجیم، روش و نمونه می‌سازیم، نتیجه را مستقل ارزیابی می‌کنیم و سپس درباره انتشار، انتقال، استقرار یا توقف تصمیم می‌گیریم. مقاله، محصول یا استارتاپ تنها خروجی‌های ممکن‌اند؛ هیچ‌کدام از پیش تضمین‌شده نیستند.</p>
+    </section>
+
+    <section class="section roadmap-section" id="roadmap">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE RTD CYCLE / 00—08</p><h2>نقشه راه مرحله‌ای</h2></div>
+        <p class="muted">هر مرحله یک خروجی و دروازه عبور دارد. مرحله بعد زمانی آغاز می‌شود که شواهد کافی باشد، نه با رسیدن یک تاریخ.</p>
+      </div>
+      <div class="progress-panel" aria-live="polite">
+        <div class="progress-copy"><b>پیشرفت ثبت‌شده</b><span id="progress-label">۰ از ۹ دروازه</span></div>
+        <div class="progress-track"><span id="progress-fill"></span></div>
+        <small>وضعیت فقط در همین مرورگر و روی همین دستگاه ذخیره می‌شود؛ هیچ حساب کاربری یا ارسال داده‌ای وجود ندارد.</small>
+      </div>
+      <div class="toolbar">
+        <label class="search-box"><span aria-hidden="true">⌕</span><input id="phase-search" type="search" placeholder="جست‌وجو در مراحل، خروجی‌ها و مفاهیم..." aria-label="جست‌وجو در مراحل نقشه راه"></label>
+        <div class="filter-group" role="group" aria-label="فیلتر مراحل">
+          <button type="button" class="filter-button active" data-filter="all" aria-pressed="true">همه</button>
+          <button type="button" class="filter-button" data-filter="research" aria-pressed="false">پژوهش</button>
+          <button type="button" class="filter-button" data-filter="engineering" aria-pressed="false">مهندسی</button>
+          <button type="button" class="filter-button" data-filter="validation" aria-pressed="false">اعتبارسنجی</button>
+          <button type="button" class="filter-button" data-filter="transfer" aria-pressed="false">انتقال و اثر</button>
+        </div>
+      </div>
+
+      <div class="phase-grid" id="phase-grid">
+        <article class="phase-card" data-phase-card data-domain="research" data-search="صورت بندی مسئله problem scope stakeholder نیاز ذی نفع محدوده معیار موفقیت ریسک">
+          <div class="phase-top"><span class="phase-number">00</span><span class="phase-tag">DISCOVERY</span></div>
+          <h3>صورت‌بندی مسئله و محدوده</h3>
+          <p>پیش از انتخاب فناوری، مشخص کن چه مسئله‌ای، برای چه کسی و با چه محدودیت‌هایی ارزش حل‌کردن دارد.</p>
+          <ul><li>تعریف مسئله، ذی‌نفع و وضعیت موجود</li><li>هدف قابل سنجش، محدوده و موارد خارج از محدوده</li><li>محدودیت منابع، ریسک اولیه و معیار توقف</li></ul>
+          <div class="deliverable"><b>خروجی</b><span>Project Brief + معیار پذیرش اولیه</span></div>
+          <label class="gate-check"><input type="checkbox" data-progress="0"><span><b>دروازه عبور:</b> مسئله روشن، محدود و قابل بررسی است؛ ذی‌نفع و معیار موفقیت مشخص‌اند.</span></label>
+        </article>
+
+        <article class="phase-card" data-phase-card data-domain="research" data-search="کشف دانش پیشینه literature review state of art prior art استاندارد شواهد منابع فرضیه">
+          <div class="phase-top"><span class="phase-number">01</span><span class="phase-tag">EVIDENCE</span></div>
+          <h3>کشف دانش و ثبت شواهد</h3>
+          <p>وضعیت دانش، راه‌حل‌های موجود، استانداردها و محدودیت‌های آن‌ها را پیدا کن؛ ایده قدیمی را به‌عنوان نوآوری معرفی نکن.</p>
+          <ul><li>جست‌وجوی مقاله، پتنت، استاندارد و محصول موجود</li><li>ثبت منبع، روش، یافته، محدودیت و کیفیت شواهد</li><li>ترسیم شکاف دانشی یا فرصت فنی</li></ul>
+          <div class="deliverable"><b>خروجی</b><span>Evidence Map + خلاصه وضعیت هنر</span></div>
+          <label class="gate-check"><input type="checkbox" data-progress="1"><span><b>دروازه عبور:</b> ادعای مسئله و شکاف آن با منابع قابل رهگیری پشتیبانی می‌شود.</span></label>
+        </article>
+
+        <article class="phase-card" data-phase-card data-domain="research" data-search="طراحی پژوهش روش research question hypothesis methodology experiment data plan ethics">
+          <div class="phase-top"><span class="phase-number">02</span><span class="phase-tag">RESEARCH DESIGN</span></div>
+          <h3>طراحی پژوهش و روش ارزیابی</h3>
+          <p>پرسش، فرضیه یا فرض طراحی را به روشی تبدیل کن که نتیجه مثبت و منفی آن قابل تشخیص باشد.</p>
+          <ul><li>انتخاب روش کمی، کیفی، محاسباتی، تجربی یا طراحی‌محور</li><li>تعریف داده، نمونه، متغیر، baseline و معیار اندازه‌گیری</li><li>طرح تحلیل، بازتولیدپذیری، حریم خصوصی و مجوز اخلاق</li></ul>
+          <div class="deliverable"><b>خروجی</b><span>Research / Experiment Protocol</span></div>
+          <label class="gate-check"><input type="checkbox" data-progress="2"><span><b>دروازه عبور:</b> روش می‌تواند پرسش را پاسخ دهد و داده/آزمایش آن اخلاقی و ایمن است.</span></label>
+        </article>
+
+        <article class="phase-card" data-phase-card data-domain="engineering" data-search="امکان سنجی طراحی سامانه feasibility system design requirements architecture tradeoffs risk TRL">
+          <div class="phase-top"><span class="phase-number">03</span><span class="phase-tag">FEASIBILITY</span></div>
+          <h3>امکان‌سنجی و طراحی سامانه</h3>
+          <p>راه‌حل‌های ممکن را مقایسه کن و پیش از ساخت کامل، ریسک فنی و وابستگی‌های مهم را آشکار کن.</p>
+          <ul><li>نیازمندی‌های عملکردی و غیرعملکردی</li><li>معماری، رابط‌ها، جریان داده و انتخاب فناوری</li><li>مقایسه گزینه‌ها، ریسک‌ها و سطح بلوغ فناوری (TRL)</li></ul>
+          <div class="deliverable"><b>خروجی</b><span>System Design + تصمیم مستند درباره فناوری</span></div>
+          <label class="gate-check"><input type="checkbox" data-progress="3"><span><b>دروازه عبور:</b> طراحی با منابع واقعی سازگار است و ریسک‌های بحرانی برنامه کنترل دارند.</span></label>
+        </article>
+
+        <article class="phase-card" data-phase-card data-domain="engineering" data-search="اثبات مفهوم proof of concept PoC prototype baseline simulation آزمایش کوچک">
+          <div class="phase-top"><span class="phase-number">04</span><span class="phase-tag">PROOF OF CONCEPT</span></div>
+          <h3>اثبات مفهوم (PoC)</h3>
+          <p>کوچک‌ترین آزمایشی را بساز که مهم‌ترین فرض فنی را تأیید یا رد کند. هنوز محصول کامل نساز.</p>
+          <ul><li>یک فرضیه پرریسک را انتخاب کن</li><li>شبیه‌سازی، نمونه آزمایشگاهی یا نسخه حداقلی بساز</li><li>نتیجه منفی، خطا و محدودیت را هم ثبت کن</li></ul>
+          <div class="deliverable"><b>خروجی</b><span>PoC قابل اجرا + گزارش آزمایش</span></div>
+          <label class="gate-check"><input type="checkbox" data-progress="4"><span><b>دروازه عبور:</b> مهم‌ترین فرض با آزمایش قابل تکرار بررسی شده است.</span></label>
+        </article>
+
+        <article class="phase-card" data-phase-card data-domain="engineering" data-search="نمونه سازی prototype integration implementation build engineering reproducibility documentation">
+          <div class="phase-top"><span class="phase-number">05</span><span class="phase-tag">DEVELOPMENT</span></div>
+          <h3>نمونه‌سازی و یکپارچه‌سازی</h3>
+          <p>فقط بعد از اثبات فرض‌های اصلی، اجزا را به نمونه‌ای منسجم تبدیل کن که دیگران هم بتوانند اجرا و بررسی‌اش کنند.</p>
+          <ul><li>پیاده‌سازی تکرارشونده و مدیریت نسخه</li><li>یکپارچه‌سازی اجزا و کنترل وابستگی‌ها</li><li>ثبت محیط اجرا، داده آزمایشی و دستور بازتولید</li></ul>
+          <div class="deliverable"><b>خروجی</b><span>Prototype + راهنمای اجرا و بازتولید</span></div>
+          <label class="gate-check"><input type="checkbox" data-progress="5"><span><b>دروازه عبور:</b> نمونه پایدار و قابل اجراست؛ محدوده کارکرد و ناتوانی‌های آن معلوم است.</span></label>
+        </article>
+
+        <article class="phase-card" data-phase-card data-domain="validation" data-search="راستی آزمایی اعتبارسنجی verification validation test baseline benchmark usability reliability security">
+          <div class="phase-top"><span class="phase-number">06</span><span class="phase-tag">VERIFY &amp; VALIDATE</span></div>
+          <h3>راستی‌آزمایی و اعتبارسنجی (V&amp;V)</h3>
+          <p>دو پرسش جداگانه را پاسخ بده: آیا نمونه مطابق مشخصات ساخته شده؟ آیا واقعاً مسئله موردنظر را حل می‌کند؟</p>
+          <ul><li>آزمون نیازمندی‌ها، عملکرد، امنیت و قابلیت اطمینان</li><li>مقایسه با baseline و ثبت شرایط آزمایش</li><li>ارزیابی کاربر/ذی‌نفع فقط با رضایت و مجوز لازم</li></ul>
+          <div class="deliverable"><b>خروجی</b><span>Test Plan + Validation Report</span></div>
+          <label class="gate-check"><input type="checkbox" data-progress="6"><span><b>دروازه عبور:</b> ادعاها به نتایج آزمون وصل‌اند و محدودیت‌ها صریح گزارش شده‌اند.</span></label>
+        </article>
+
+        <article class="phase-card" data-phase-card data-domain="transfer" data-search="انتقال فناوری انتشار open source intellectual property license deployment technology transfer handover">
+          <div class="phase-top"><span class="phase-number">07</span><span class="phase-tag">TRANSFER</span></div>
+          <h3>انتشار، انتقال یا استقرار</h3>
+          <p>با توجه به شواهد و سیاست‌های مالکیت فکری، مناسب‌ترین راه استفاده از نتیجه را انتخاب کن؛ تجاری‌سازی اجباری نیست.</p>
+          <ul><li>مستندات، کد/داده مجاز، مجوز و بسته تحویل</li><li>بررسی مالکیت فکری و سیاست مؤسسه پیش از افشای عمومی</li><li>انتخاب انتشار علمی، متن‌باز، انتقال، پایلوت یا توقف</li></ul>
+          <div class="deliverable"><b>خروجی</b><span>Release / Handover Package + تصمیم انتقال</span></div>
+          <label class="gate-check"><input type="checkbox" data-progress="7"><span><b>دروازه عبور:</b> مالکیت، مجوز، مسئول نگهداری و روش تحویل روشن‌اند.</span></label>
+        </article>
+
+        <article class="phase-card" data-phase-card data-domain="transfer" data-search="اثر impact adoption maintenance sustainability portfolio lessons learned scale stop next decision">
+          <div class="phase-top"><span class="phase-number">08</span><span class="phase-tag">IMPACT &amp; LEARNING</span></div>
+          <h3>سنجش اثر و تصمیم بعدی</h3>
+          <p>موفقیت را با استفاده واقعی، کیفیت شواهد و هزینه نگهداری بسنج؛ نه فقط با تعداد قابلیت‌ها یا ظاهر دمو.</p>
+          <ul><li>سنجش اثر فنی، علمی، اجتماعی یا اقتصادی</li><li>ثبت هزینه نگهداری، بدهی فنی و ریسک باقی‌مانده</li><li>تصمیم شفاف: ادامه، اصلاح، انتقال، انتشار یا توقف</li></ul>
+          <div class="deliverable"><b>خروجی</b><span>Impact Review + تصمیم مرحله بعد</span></div>
+          <label class="gate-check"><input type="checkbox" data-progress="8"><span><b>دروازه عبور:</b> نتیجه و تصمیم بعدی بر شواهد و مسئولیت نگهداری متکی‌اند.</span></label>
+        </article>
+      </div>
+      <p class="empty-state" id="empty-state" hidden>مرحله‌ای با این عبارت پیدا نشد.</p>
+      <p class="section-footnote">دروازه‌ها چک‌لیست شخصی‌اند، نه گواهی رسمی یا تأیید علمی. برای هر پروژه معیارهای تخصصی خودش را نیز بنویسید.</p>
+    </section>
+
+    <section class="section tracks-section" id="tracks">
+      <div class="section-heading"><div><p class="eyebrow">TECHNICAL LANES / 02</p><h2>حوزه‌های تخصصی و اتصال‌ها</h2></div><p class="muted">هسته RTD مشترک است؛ هر تیم فقط ابزار و دانش تخصصی لازم برای مسئله خود را اضافه می‌کند.</p></div>
+      <div class="track-grid">
+        <article class="track-card"><span>01 / SOFTWARE &amp; AI</span><h3>نرم‌افزار، هوش مصنوعی و داده</h3><p>طراحی سامانه، داده و کیفیت آن، مدل‌سازی، ارزیابی مدل، API، امنیت و بازتولیدپذیری.</p><small>اتصال: Workshop Zero · Software Engineering · Zand Researcher</small></article>
+        <article class="track-card"><span>02 / EMBEDDED &amp; ROBOTICS</span><h3>سیستم نهفته، IoT و روباتیک</h3><p>شبیه‌سازی، حسگر، کنترل، نمونه‌سازی و یکپارچه‌سازی؛ سخت‌افزار فقط با دسترسی و نظارت تأییدشده.</p><small>اتصال: Bootcraft · IoT · Robotics · Networking</small></article>
+        <article class="track-card"><span>03 / COMPUTATIONAL SCIENCE</span><h3>علوم محاسباتی و مدل‌سازی</h3><p>ریاضی، آمار، شبیه‌سازی، تحلیل داده، طراحی آزمایش و بررسی عدم‌قطعیت.</p><small>اتصال: Quant · Zand Researcher · Software</small></article>
+        <article class="track-card"><span>04 / SECURITY &amp; RELIABILITY</span><h3>امنیت، ایمنی و تاب‌آوری</h3><p>مدل تهدید، حریم خصوصی، طراحی امن، آزمون، قابلیت اطمینان و مدیریت ریسک.</p><small>اتصال: Cybersecurity · CTF · Bootcraft · Software</small></article>
+        <article class="track-card"><span>05 / PRODUCT &amp; HUMAN SYSTEMS</span><h3>محصول، طراحی و نیاز انسانی</h3><p>کشف نیاز، طراحی تجربه، دسترس‌پذیری، آزمون کاربردپذیری و انتقال نتیجه به محیط واقعی.</p><small>اتصال: FinTech · Game Development · CE English</small></article>
+      </div>
+    </section>
+
+    <section class="section method-section" id="method">
+      <div class="section-heading"><div><p class="eyebrow">HOW WE WORK / 03</p><h2>روش اجرا: تیم کوچک، خروجی روشن</h2></div><p class="muted">پیشرفت از شواهد می‌آید؛ نه از فشردن همه موضوعات در یک دوره طولانی.</p></div>
+      <div class="method-grid">
+        <article><span>01</span><h3>مسئله‌محور</h3><p>پروژه با یک سؤال یا نیاز واقعی شروع می‌شود؛ ابزار پس از آن انتخاب می‌شود.</p></article>
+        <article><span>02</span><h3>دانشجو-محور</h3><p>تقسیم کار، گزارش، مستندسازی و بازبینی همتا توسط اعضای تیم انجام می‌شود.</p></article>
+        <article><span>03</span><h3>استاد مشاور</h3><p>جلسه منظم برای بازبینی روش، کیفیت شواهد و تصمیم‌های پرریسک؛ تناوب با توافق و ظرفیت واقعی.</p></article>
+        <article><span>04</span><h3>مرحله‌ای و قابل توقف</h3><p>هر دروازه می‌تواند به ادامه، اصلاح، بازگشت به مرحله قبل یا توقف منجر شود.</p></article>
+      </div>
+      <div class="roles-panel">
+        <h3>نقش‌های پیشنهادی یک تیم</h3>
+        <p>اندازه تیم را پیچیدگی مسئله تعیین می‌کند؛ برای پروژه دانشجویی کوچک معمولاً ۳ تا ۵ عضو کافی است. یک نفر می‌تواند چند نقش داشته باشد و نقش‌ها قابل چرخش‌اند.</p>
+        <div class="role-list"><span>مسئله و ذی‌نفع</span><span>پژوهش و شواهد</span><span>داده و آزمایش</span><span>مهندسی و نمونه‌سازی</span><span>امنیت و اعتبارسنجی</span><span>مستندسازی و ارائه</span></div>
+      </div>
+    </section>
+
+    <section class="section resources-section" id="resources">
+      <div class="section-heading"><div><p class="eyebrow">OPEN TOOLBOX / 04</p><h2>جعبه‌ابزار آزاد و قابل جایگزینی</h2></div><p class="muted">هیچ ابزار خاصی اجباری نیست. ابزار را با نیاز پروژه، توان دستگاه، مجوز و دسترسی واقعی انتخاب کنید.</p></div>
+      <div class="resource-grid">
+        <div><h3>کشف منابع</h3><p><a href="https://www.zotero.org/">Zotero</a> · <a href="https://openalex.org/">OpenAlex</a> · <a href="https://www.crossref.org/">Crossref</a></p><small>برای مدیریت منابع، متادیتا و جست‌وجوی پیشینه.</small></div>
+        <div><h3>تحلیل و آزمایش</h3><p><a href="https://jupyter.org/">Jupyter</a> · <a href="https://www.r-project.org/">R</a> · <a href="https://www.gnu.org/software/octave/">GNU Octave</a></p><small>برای تحلیل، محاسبات و ثبت آزمایش؛ بر اساس نیاز انتخاب شود.</small></div>
+        <div><h3>ساخت و نسخه‌بندی</h3><p><a href="https://git-scm.com/">Git</a> · <a href="https://code.visualstudio.com/">VS Code</a> · <a href="https://www.kicad.org/">KiCad</a></p><small>برای کد، همکاری و طراحی الکترونیک؛ جایگزین‌های محلی مجازند.</small></div>
+        <div><h3>مدل و نمونه</h3><p><a href="https://www.freecad.org/">FreeCAD</a> · <a href="https://www.blender.org/">Blender</a> · <a href="https://godotengine.org/">Godot</a></p><small>برای CAD، مدل‌سازی و نمونه‌های تعاملی.</small></div>
+      </div>
+      <a class="text-link" href="https://github.com/Shaiinarab/rtd-roadmap/blob/main/docs/research-and-transfer.md">منابع مرجع، TRL و انتقال فناوری را بخوان ←</a>
+    </section>
+
+    <section class="section guardrails" id="guardrails">
+      <div><p class="eyebrow">RESPONSIBLE DEVELOPMENT / 05</p><h2>مرزهای ثابت</h2></div>
+      <div class="guardrail-list">
+        <p><b>اخلاق و داده:</b> داده شخصی یا مشارکت انسان بدون رضایت، مجوز و حفاظت مناسب وارد پروژه نمی‌شود.</p>
+        <p><b>ایمنی:</b> آزمایشگاه، سخت‌افزار، برق، مواد یا تجهیزات فقط با مسئول مشخص، محیط مجاز و رویه ایمنی تأییدشده.</p>
+        <p><b>مالکیت فکری:</b> پیش از انتشار عمومی، مالکیت، مجوزها، قراردادها و سیاست مؤسسه بررسی می‌شوند.</p>
+        <p><b>امنیت:</b> آزمون تهاجمی فقط روی محیط خودتان یا هدف دارای مجوز روشن انجام می‌شود.</p>
+        <p><b>واقع‌گرایی:</b> بودجه، محل، رایانه، تجهیزات، GPU و API تأییدنشده فرض نمی‌شوند؛ شبیه‌سازی و جایگزین کم‌هزینه اولویت دارند.</p>
+      </div>
+    </section>
+
+    <section class="section next-steps">
+      <p class="eyebrow">START SMALL / STAY RIGOROUS</p>
+      <h2>یک مسئله محدود انتخاب کن.<br><em>یک ادعای بزرگ را آزمایش کن.</em></h2>
+      <p>برای شروع، یک Project Brief بساز و فقط نخستین دروازه‌ای را تکمیل کن که شواهدش را نداری.</p>
+      <div class="hero-actions">
+        <a class="button primary" href="https://github.com/Shaiinarab/rtd-roadmap/blob/main/templates/project-brief.md">قالب تعریف پروژه ↗</a>
+        <a class="button secondary" href="https://github.com/Shaiinarab/rtd-roadmap/blob/main/docs/roadmap.md">جزئیات کامل مراحل ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div><b>RTD ROADMAP</b><p>Research &amp; Technological Development · Zand CE ecosystem</p></div>
+    <div class="footer-links"><a href="https://github.com/Shaiinarab/rtd-roadmap">مخزن GitHub</a><a href="https://shaiinarab.github.io/zand-ce-association/">Zand CE Hub</a><a href="https://github.com/Shaiinarab/rtd-roadmap/issues">پیشنهاد و مسئله</a></div>
+    <p class="fine">چارچوب آموزشی پیشنهادی و مستقل؛ نه برنامه مصوب رسمی، نه تضمین بودجه و تجهیزات، و نه جایگزین مجوز اخلاقی، ایمنی یا حقوقی.</p>
+  </footer>
+</body>
+</html>
