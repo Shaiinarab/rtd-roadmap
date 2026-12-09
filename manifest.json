@@ -1,11 +1,11 @@
 {
   "version": "0.1.0",
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "status": "draft-not-institutionally-approved",
-  "title": "RTD Roadmap — Research & Technological Development",
+  "title": "RTD Roadmap — SACE Research & Technological Development",
   "language": "fa-IR",
   "site": "https://shaiinarab.github.io/rtd-roadmap/",
-  "purpose": "Cross-disciplinary, evidence-led pathway connecting research, engineering development, verification, validation, and responsible technology transfer.",
+  "purpose": "Independent SACE learning pathway connecting research, engineering development, verification, validation, and responsible technology transfer.",
   "delivery": {
     "hosting": "github-pages",
     "workflow": ".github/workflows/pages.yml",
