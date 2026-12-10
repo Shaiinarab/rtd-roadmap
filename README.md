@@ -2,7 +2,7 @@
 
 **نقشه راه میان‌رشته‌ای پژوهش و توسعه فناوری**
 
-[مشاهده وب‌سایت](https://shaiinarab.github.io/rtd-roadmap/) · [نقشه راه کامل](docs/roadmap.md) · [قواعد اجرا](docs/governance.md) · [منابع](docs/research-and-transfer.md)
+[مشاهده وب‌سایت](https://shaiinarab.github.io/zand-ce-roadmap-rtd/) · [نقشه راه کامل](docs/roadmap.md) · [قواعد اجرا](docs/governance.md) · [منابع](docs/research-and-transfer.md)
 
 RTD مسیر تبدیل یک مسئله یا پرسش معتبر به نتیجه‌ای قابل بررسی است: از کشف مسئله و شواهد تا طراحی پژوهش، توسعه نمونه، آزمون، انتشار یا انتقال فناوری. مسیر برای دانشجویان رشته‌های مختلف طراحی شده و به یک زبان برنامه‌نویسی، آزمایشگاه، GPU یا ابزار خاص وابسته نیست.
 
@@ -55,7 +55,7 @@ RTD مسیر تبدیل یک مسئله یا پرسش معتبر به نتیجه
 
 ## GitHub Pages
 
-برای نخستین انتشار در مخزن جدید، یک‌بار در [Settings → Pages](https://github.com/Shaiinarab/rtd-roadmap/settings/pages) مقدار **Source** را روی **GitHub Actions** تنظیم کنید. سپس workflow با نام **Build and deploy RTD Roadmap** اجرا می‌شود. راهنمای کامل: [docs/deployment.md](docs/deployment.md).
+برای نخستین انتشار در مخزن جدید، یک‌بار در [Settings → Pages](https://github.com/Shaiinarab/zand-ce-roadmap-rtd/settings/pages) مقدار **Source** را روی **GitHub Actions** تنظیم کنید. سپس workflow با نام **Build and deploy RTD Roadmap** اجرا می‌شود. راهنمای کامل: [docs/deployment.md](docs/deployment.md).
 
 ## وضعیت
 
