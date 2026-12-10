@@ -4,7 +4,7 @@
   "status": "draft-not-institutionally-approved",
   "title": "RTD Roadmap — SACE Research & Technological Development",
   "language": "fa-IR",
-  "site": "https://shaiinarab.github.io/zand-ce-roadmap-rtd/",
+  "site": "https://shaiinarab.github.io/sace-roadmap-rtd/",
   "purpose": "Independent SACE learning pathway connecting research, engineering development, verification, validation, and responsible technology transfer.",
   "delivery": {
     "hosting": "github-pages",
@@ -32,10 +32,10 @@
     "product-human-systems"
   ],
   "related_projects": [
-    "https://github.com/Shaiinarab/zand-ce-hub",
-    "https://github.com/Shaiinarab/zand-ce-roadmap-research",
-    "https://github.com/Shaiinarab/zand-ce-event-workshop-zero",
-    "https://github.com/Shaiinarab/zand-ce-event-bootcraft"
+    "https://github.com/Shaiinarab/sace-hub",
+    "https://github.com/Shaiinarab/sace-roadmap-research",
+    "https://github.com/Shaiinarab/sace-roadmap-everyday-ai",
+    "https://github.com/Shaiinarab/sace-event-bootcraft"
   ],
   "approval_notice": "This is an independent educational framework. Publication does not imply institutional approval, confirmed supervision, budget, facilities, or equipment."
 }
